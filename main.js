@@ -7,7 +7,7 @@
 
 
 // The API endpoint that returns a random joke
-const JOKE_URL = "https://official-joke-api.appspot.com/random_joke";
+const JOKE_URL = "https://v2.jokeapi.dev/joke/Any?type=twopart&safe-mode";
 
 // Grab the elements where the joke will go
 const setupEl = document.getElementById("setup");
@@ -54,9 +54,8 @@ async function fetchJoke() {
 
 function displayJoke(joke) {
   // ✍️ Solve it here ✍️
-setupEl.textContent = joke.setup;
-punchlineEl.textContent = joke.punchline;
-   
+  setupEl.textContent = joke.setup;
+  punchlineEl.textContent = joke.delivery;
 }
 
 
